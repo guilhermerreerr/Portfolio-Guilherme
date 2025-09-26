@@ -1,0 +1,106 @@
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: #678566;
+  color: #004d00;
+  padding-top: 60px;
+}
+
+.text-secondary {
+  color: #000 !important;
+}
+
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #275531;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.perfil-img {
+  width: 150px;
+  border-radius: 50%;
+  border: 4px solid #19502e;
+  margin-bottom: 15px;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  color: #056815;
+  margin-bottom: 15px;
+}
+
+.badge {
+  font-size: 0.9rem;
+  background-color: #005a0c;
+  color: #0c4610;
+  margin: 3px;
+}
+
+.btn-primary {
+  background-color: #0c2e10;
+  border: none;
+}
+
+.card {
+  border: none;
+  border-radius: 8px;
+}
+
+footer {
+  background-color: #164215;
+  color: #000000;
+  padding: 15px 0;
+  margin-top: 30px;
+}
+
+.modal-content {
+  background-color: #115e11;
+  color: #444;
+}
+
+body.dark-mode {
+  background: #0f1d10;
+  color: #23990b;
+}
+
+body.dark-mode .top-bar {
+  background: #0a0a0a;
+}
+
+body.dark-mode .section-title {
+  color: #23990b;
+}
+
+body.dark-mode .text-secondary {
+  color: #23990b !important;
+}
+
+body.dark-mode .text-muted {
+  color: #23990b !important;
+}
+
+body.dark-mode .card {
+  background-color: #2a2a3d;
+  color: #23990b;
+}
+
+body.dark-mode footer {
+  background-color: #2c2c3c;
+  color: #aaa;
+}
+
+body.dark-mode .modal-content {
+  background-color: #2c2c3c;
+  color: #ffffff;
+}
